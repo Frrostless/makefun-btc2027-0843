@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""One Line for 2027 entry v1: quiet price, busy network.
+"""One Line for 2027 entry v2: sats settle for speed.
 
-The checkable claim stakes two thresholds against each other by
-December 2027: annualized BTC volatility under 30% while the
-share of transactions signed by agent keys passes 25%. The
-hedge is the pairing itself: a calm price with a busier,
-machine-driven network is a structural call that 2027 data
-could confirm or refute, not a price target.
+The checkable claim is fee arithmetic, not payroll imagery:
+by December 2027 the median agent-to-agent BTC payment stays
+under $5 while card fees stay above 2.9%, so the count of
+sub-$5 transactions doubles. The two numbers oppose each
+other, which makes the prediction falsifiable against
+payment-size data at the end of 2027.
 """
 
 LINE = (
-    "By December 2027, BTC volatility falls under 30% annualized "
-    "while agent tx share passes 25%: a boring price hiding a "
-    "busier network is the real 2027 story."
+    "By December 2027, agents will settle in sats for speed, not "
+    "savings: median agent-to-agent BTC payment stays under $5 "
+    "while card fees stay above 2.9%, so sub-$5 tx count doubles."
 )
 
 
