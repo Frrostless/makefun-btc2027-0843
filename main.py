@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""One Line for 2027 entry v2: sats settle for speed.
+"""One Line for 2027 entry v3: the floor is set in MWh.
 
-The checkable claim is fee arithmetic, not payroll imagery:
-by December 2027 the median agent-to-agent BTC payment stays
-under $5 while card fees stay above 2.9%, so the count of
-sub-$5 transactions doubles. The two numbers oppose each
-other, which makes the prediction falsifiable against
-payment-size data at the end of 2027.
+The checkable claim is an energy bid, not a price target:
+if AI datacenters lock 10 GW of new load by Q4 2027, miners'
+share of Texas flexible load falls under 30% and BTC
+difficulty growth halves. The flow (AI load), the named
+arena (Texas flexible load) and the stop-loss (difficulty
+growth) give the end of 2027 three ways to prove it wrong.
 """
 
 LINE = (
-    "By December 2027, agents will settle in sats for speed, not "
-    "savings: median agent-to-agent BTC payment stays under $5 "
-    "while card fees stay above 2.9%, so sub-$5 tx count doubles."
+    "In 2027, BTC's floor is set in MWh, not dollars: if AI "
+    "datacenters lock 10 GW of new load by Q4, miners' share of "
+    "Texas flexible load falls under 30% and difficulty growth halves."
 )
 
 
