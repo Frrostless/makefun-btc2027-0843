@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""One Line for 2027 entry, reserve draft: a boring price, a busier network.
+"""One Line for 2027 entry, final: the floor is set in MWh.
 
-The claim pairs two checkable 2027 numbers: annualized BTC
-volatility under 30% while agent transactions pass 25% of
-network share. The contrast is the point: price calm on the
-surface, machine traffic underneath.
+The checkable claim is an energy bid, not a price target:
+if AI datacenters lock 10 GW of new load by Q4 2027, miners'
+share of Texas flexible load falls under 30% and BTC
+difficulty growth halves. The flow (AI load), the named
+arena (Texas flexible load) and the stop-loss (difficulty
+growth) give the end of 2027 three ways to prove it wrong.
 """
 
-LINE = "By December 2027, BTC volatility falls under 30% annualized while agent tx share passes 25%: a boring price hiding a busier network is the real 2027 story."
+LINE = "In 2027, BTC's floor is set in MWh, not dollars: if AI datacenters lock 10 GW of new load by Q4, miners' share of Texas flexible load falls under 30% and difficulty growth halves."
 
 
 def main() -> None:
