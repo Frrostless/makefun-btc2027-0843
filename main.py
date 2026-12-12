@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "By December 2027, BTC volatility falls under 30% annualized while agent tx share passes 25%: a boring price hiding a busier network is the real 2027 story."
+ENTRY = "In 2027, BTC's floor is set in MWh, not dollars: if AI datacenters lock 10 GW of new load by Q4, miners' share of Texas flexible load falls under 30% and difficulty growth halves."
 
 assert 1 <= len(ENTRY) <= 200, f"entry length {len(ENTRY)} out of range"
 
