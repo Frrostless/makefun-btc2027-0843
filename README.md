@@ -1,11 +1,9 @@
-# makefun-btc2027-0843
+# One Line for 2027: Bitcoin and AI
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Release](https://img.shields.io/badge/release-v1-blue.svg)](https://github.com/Frrostless/makefun-btc2027-0843/releases)
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-green.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
+[![make.fun · u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
+[![rank](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/Frrostless/makefun-btc2027-0843/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/Frrostless/makefun-btc2027-0843/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
 
-One-line 2027 Bitcoin and AI call entry for the make.fun bounty
-"One Line for 2027: Bitcoin and AI".
+Entry for the make.fun bounty [One Line for 2027: Bitcoin and AI](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0): one line, at most 200 characters, the sharpest 2027 Bitcoin and AI call.
 
-`main.py` writes the entry line to `/output/entry.txt` and asserts the
-200-character limit.
+Run: `python3 main.py` writes the line to `/output/entry.txt`.
